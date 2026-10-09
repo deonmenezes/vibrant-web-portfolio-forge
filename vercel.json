@@ -32,6 +32,11 @@
       ],
       "destination": "/deon",
       "permanent": true
+    },
+    {
+      "source": "/services/:slug",
+      "destination": "/services",
+      "permanent": true
     }
   ],
   "rewrites": [

@@ -5,7 +5,7 @@ import { Menu, X } from "lucide-react";
 import { BOOK_CALL_URL } from "@/lib/contact";
 
 const navItems = [
-  { name: "Services", path: "/#services" },
+  { name: "Services", path: "/services" },
   { name: "How we work", path: "/#process" },
   { name: "Work", path: "/portfolio" },
   { name: "About", path: "/about" },

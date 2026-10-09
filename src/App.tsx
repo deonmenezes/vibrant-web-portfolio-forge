@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
 import { AnimatePresence, LazyMotion, domAnimation } from "framer-motion";
 import { lazy, Suspense } from "react";
 import Index from "./pages/Index";
@@ -15,16 +15,6 @@ const Contact = lazy(() => import("./pages/Contact"));
 const Career = lazy(() => import("./pages/Career"));
 const Privacy = lazy(() => import("./pages/Privacy"));
 const NotFound = lazy(() => import("./pages/NotFound"));
-const WebDevelopment = lazy(() => import("./pages/services/web-development"));
-const VRARDevelopment = lazy(() => import("./pages/services/vr-ar-development"));
-const ARVRMarketing = lazy(() => import("./pages/services/ar-vr-marketing"));
-const ThreeDDevelopment = lazy(() => import("./pages/services/3d-development"));
-const VideoEditing = lazy(() => import("./pages/services/video-editing"));
-const DesignServices = lazy(() => import("./pages/services/design-services"));
-const DigitalMarketing = lazy(() => import("./pages/services/digital-marketing"));
-const MobileApps = lazy(() => import("./pages/services/mobile-apps"));
-const UIUXDesign = lazy(() => import("./pages/services/ui-ux-design"));
-const AISolutions = lazy(() => import("./pages/services/ai-solutions"));
 import LenisSmoothScroll from "./components/LenisSmoothScroll";
 import ScrollToTop from "./components/ScrollToTop";
 import { RouteSEO } from "./components/RouteSEO";
@@ -85,17 +75,8 @@ const AppWithAnalytics = () => {
         <Route path="/pay/success" element={<PayResult />} />
         <Route path="/pay/cancelled" element={<PayResult />} />
         
-        {/* Service Routes */}
-        <Route path="/services/web-development" element={<WebDevelopment />} />
-        <Route path="/services/vr-ar-development" element={<VRARDevelopment />} />
-        <Route path="/services/ar-vr-marketing" element={<ARVRMarketing />} />
-        <Route path="/services/3d-development" element={<ThreeDDevelopment />} />
-        <Route path="/services/video-editing" element={<VideoEditing />} />
-        <Route path="/services/design-services" element={<DesignServices />} />
-        <Route path="/services/digital-marketing" element={<DigitalMarketing />} />
-        <Route path="/services/mobile-apps" element={<MobileApps />} />
-        <Route path="/services/ui-ux-design" element={<UIUXDesign />} />
-        <Route path="/services/ai-solutions" element={<AISolutions />} />
+        {/* The old per-service pages are gone; everything lives on /services now. */}
+        <Route path="/services/:slug" element={<Navigate to="/services" replace />} />
 
         <Route path="*" element={<NotFound />} />
       </Routes>

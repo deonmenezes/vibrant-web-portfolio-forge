@@ -144,7 +144,7 @@ const Pay = () => {
                     className={inputClass}
                   >
                     <option value="">General / invoice payment</option>
-                    {SERVICES.map((s) => (
+                    {SERVICES.filter((s) => s.slug === "ai-solutions" || s.slug === initialService).map((s) => (
                       <option key={s.slug} value={s.slug}>
                         {s.name}
                       </option>
@@ -206,7 +206,7 @@ const Pay = () => {
                     rows={3}
                     value={note}
                     onChange={(e) => setNote(e.target.value)}
-                    placeholder="Milestone 2 of 3, deposit for VR demo..."
+                    placeholder="Milestone 2 of 3, deposit for MCP server..."
                     className={inputClass}
                   />
                 </div>
@@ -257,8 +257,8 @@ const Pay = () => {
                 },
                 {
                   icon: <CreditCard className="h-6 w-6" aria-hidden="true" />,
-                  title: "Fixed price packages",
-                  text: "Prefer a package? Every service page has priced packages with one click checkout.",
+                  title: "Need a quote first?",
+                  text: "Book a free call and we scope the work with you before you pay anything.",
                 },
               ].map((item) => (
                 <div key={item.title} className="relative">
@@ -277,7 +277,7 @@ const Pay = () => {
                 to="/services"
                 className="block text-center px-6 py-4 font-black uppercase border-4 border-white text-white hover:bg-white hover:text-black transition-colors"
               >
-                Browse service packages
+                See what we set up
               </Link>
               <p className="text-white/50 text-sm text-center">
                 Questions about an invoice?{" "}

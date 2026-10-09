@@ -6,6 +6,7 @@ const columns = [
   {
     title: "Company",
     links: [
+      { name: "Services", to: "/services" },
       { name: "About", to: "/about" },
       { name: "Work", to: "/portfolio" },
       { name: "Careers", to: "/career" },
@@ -29,7 +30,8 @@ export const Footer = () => (
       <div>
         <img src="/virelity_logo_transparent.png" alt="Virelity" className="h-8 w-auto" height="32" />
         <p className="mt-5 max-w-xs leading-relaxed text-white/55">
-          An AI transformation company. We help businesses put AI to work, from first audit to full rollout.
+          An AI transformation and harness company. We set up the MCP servers, skills and agents that put AI to
+          work in your business.
         </p>
         <div className="mt-6 flex gap-3">
           <a

@@ -7,130 +7,52 @@
   },
   "routes": {
     "/": {
-      "title": "Virelity | AI Transformation Company",
-      "description": "Virelity is an AI transformation company. We find where AI saves your business time and money, build AI agents and automation into your tools, and train your team to use them. Book a free call.",
-      "keywords": "AI transformation company, AI transformation consulting, AI consulting, AI strategy, AI automation agency, custom AI agents, business process automation, AI adoption, AI training for teams",
+      "title": "Virelity | AI Transformation & Harness Company",
+      "description": "Virelity is an AI transformation and harness company. We set up custom MCP servers, skills, agents and guardrails so AI does real work inside your business, then train your team to run it. Book a free call.",
+      "keywords": "AI transformation company, AI harness company, custom MCP server development, MCP server setup, Model Context Protocol consulting, Claude skills, AI agents for business, Claude Code setup, AI workflow automation, AI adoption training",
       "priority": 1.0,
       "changefreq": "weekly"
     },
     "/services": {
-      "title": "AI, Web & Mobile App Development Services | Virelity",
-      "description": "AI agents and chatbots, web development, iOS and Android apps, UI/UX design, VR/AR, 3D, video and digital marketing. Fixed-price packages, pay online.",
-      "keywords": "software development services, AI development services, web and app development agency, custom software company, full service digital agency",
+      "title": "AI Harness Services: MCP Servers, Skills & Agents | Virelity",
+      "description": "Custom MCP servers, skills and playbooks, AI agents, coding-agent setup, guardrails and evals, and team training. Everything your AI needs to do real work in your business.",
+      "keywords": "custom MCP server development, MCP server setup, AI harness engineering, Claude skills development, AI agent development, Claude Code setup for teams, AI guardrails and evals, AI training for teams",
+      "service": "AI Harness Setup",
       "priority": 0.9,
       "changefreq": "weekly"
     },
-    "/services/ai-solutions": {
-      "title": "AI Agent & Chatbot Development Company | Virelity",
-      "description": "Hire Virelity to build custom AI agents, GPT and Claude chatbots, RAG knowledge bases and workflow automation that cut manual work. Packages from $5,000.",
-      "keywords": "AI agent development company, custom AI agents, AI chatbot development, hire AI developers, LLM integration, RAG development, AI workflow automation, GPT integration services, AI automation agency, generative AI consulting",
-      "service": "AI Agent Development",
-      "priority": 0.9,
-      "changefreq": "monthly"
-    },
-    "/services/web-development": {
-      "title": "Custom Web Development Company | React & Next.js | Virelity",
-      "description": "Fast, SEO-ready websites, e-commerce stores and custom web apps built with React and Next.js. Business websites from $3,500, e-commerce from $8,500.",
-      "keywords": "web development company, custom website development, React development agency, Next.js developers, e-commerce website development, web app development, SaaS development, hire web developers",
-      "service": "Web Development",
-      "priority": 0.9,
-      "changefreq": "monthly"
-    },
-    "/services/mobile-apps": {
-      "title": "iOS & Android App Development Company | Virelity",
-      "description": "Native and cross-platform mobile apps built with SwiftUI, React Native and Flutter, from MVP to App Store launch, subscriptions and AI features included.",
-      "keywords": "mobile app development company, iOS app development, Android app development, React Native developers, Flutter app development, MVP app development, hire app developers, app development agency",
-      "service": "Mobile App Development",
-      "priority": 0.9,
-      "changefreq": "monthly"
-    },
-    "/services/ui-ux-design": {
-      "title": "UI/UX Design Agency for Apps & SaaS | Virelity",
-      "description": "UI/UX design for web apps, SaaS and mobile: research, wireframes, Figma prototypes and design systems that turn visitors into customers.",
-      "keywords": "UI UX design agency, product design services, SaaS UI design, mobile app UI design, Figma design services, website redesign, UX audit",
-      "service": "UI/UX Design",
-      "priority": 0.8,
-      "changefreq": "monthly"
-    },
-    "/services/digital-marketing": {
-      "title": "Digital Marketing Agency: SEO, Ads & Social | Virelity",
-      "description": "SEO, Google Ads, Meta ads, social media and content marketing that grow leads and sales, with AI-driven reporting and creative.",
-      "keywords": "digital marketing agency, SEO services, Google Ads management, PPC agency, social media marketing agency, content marketing, lead generation services",
-      "service": "Digital Marketing",
-      "priority": 0.8,
-      "changefreq": "monthly"
-    },
-    "/services/vr-ar-development": {
-      "title": "VR & AR App Development Company | Virelity",
-      "description": "Virtual and augmented reality apps for Quest, Vision Pro, mobile and WebXR: training simulations, product demos and immersive experiences.",
-      "keywords": "VR development company, AR app development, augmented reality developers, virtual reality app development, WebXR development, Apple Vision Pro app development, Meta Quest development",
-      "service": "VR/AR Development",
-      "priority": 0.8,
-      "changefreq": "monthly"
-    },
-    "/services/ar-vr-marketing": {
-      "title": "AR & VR Marketing Experiences | Virelity",
-      "description": "AR filters, virtual try-ons and immersive VR campaigns that make your brand memorable and shareable.",
-      "keywords": "AR marketing agency, AR filters for brands, virtual try on, immersive marketing, VR marketing campaigns, experiential marketing",
-      "service": "AR/VR Marketing",
-      "priority": 0.7,
-      "changefreq": "monthly"
-    },
-    "/services/3d-development": {
-      "title": "3D Modeling, Animation & WebGL Development | Virelity",
-      "description": "3D modeling, product visualization, animation and interactive Three.js / WebGL experiences for websites, apps and ads.",
-      "keywords": "3D modeling services, 3D product visualization, 3D animation studio, Three.js development, WebGL developers, 3D website design, product rendering",
-      "service": "3D Development",
-      "priority": 0.7,
-      "changefreq": "monthly"
-    },
-    "/services/video-editing": {
-      "title": "Video Editing & Reels Production Services | Virelity",
-      "description": "Short-form reels, YouTube edits, motion graphics and promo videos edited for retention and growth.",
-      "keywords": "video editing services, reels editing, YouTube video editor, short form video editing, motion graphics, promotional video production",
-      "service": "Video Editing",
-      "priority": 0.7,
-      "changefreq": "monthly"
-    },
-    "/services/design-services": {
-      "title": "Logo, Branding & Graphic Design Services | Virelity",
-      "description": "Logo design, brand identity, pitch decks and marketing graphics for startups and growing businesses.",
-      "keywords": "logo design services, branding agency, brand identity design, graphic design services, pitch deck design, startup branding",
-      "service": "Graphic Design & Branding",
-      "priority": 0.7,
-      "changefreq": "monthly"
-    },
     "/portfolio": {
-      "title": "Portfolio: AI, Web & App Projects | Virelity",
-      "description": "Case studies of AI agents, websites, mobile apps and 3D/VR work Virelity has shipped for startups and brands.",
-      "keywords": "AI projects portfolio, web development portfolio, app development case studies, software agency portfolio",
+      "title": "Our Work: AI Projects & Case Studies | Virelity",
+      "description": "AI products and client projects Virelity has shipped for startups and brands.",
+      "keywords": "AI projects portfolio, AI case studies, AI agency portfolio, Virelity work",
       "priority": 0.8,
       "changefreq": "monthly"
     },
     "/about": {
-      "title": "About Virelity | AI & Software Agency, SF and Mumbai",
-      "description": "Virelity is an AI-first software agency founded by Deon Menezes, building AI agents, apps and websites from San Francisco and Mumbai.",
-      "keywords": "about Virelity, AI software agency, Deon Menezes, AI company San Francisco, software company Mumbai",
+      "title": "About Virelity | AI Transformation & Harness Company",
+      "description": "Virelity is an AI transformation and harness company founded by Deon Menezes. We set up MCP servers, skills and agents for businesses from San Francisco and Mumbai.",
+      "keywords": "about Virelity, AI harness company, AI transformation company, Deon Menezes, AI company San Francisco, AI company Mumbai",
       "priority": 0.7,
       "changefreq": "monthly"
     },
     "/team": {
       "title": "Our Team | Virelity",
-      "description": "Meet the engineers, designers and creators behind Virelity.",
+      "description": "Meet the team behind Virelity.",
+      "noindex": true,
       "keywords": "Virelity team, AI engineers, software developers, designers",
       "priority": 0.5,
       "changefreq": "monthly"
     },
     "/contact": {
-      "title": "Contact Virelity | Free AI & Software Consultation",
-      "description": "Tell us about your project and book a free 15-minute call about AI agents, apps or websites. Email, WhatsApp or booking form.",
-      "keywords": "contact Virelity, free AI consultation, hire AI agency, software project quote, app development quote",
+      "title": "Contact Virelity | Free AI Harness Consultation",
+      "description": "Tell us how your team works and book a free call about MCP servers, skills and AI agents for your business. Email or WhatsApp.",
+      "keywords": "contact Virelity, free AI consultation, hire AI harness engineers, MCP server quote, AI agent setup",
       "priority": 0.8,
       "changefreq": "monthly"
     },
     "/career": {
       "title": "Careers at Virelity | AI, Software & Design Jobs",
-      "description": "Join Virelity to build AI agents, apps and immersive experiences. Remote-friendly roles in engineering, design and content.",
+      "description": "Join Virelity to build MCP servers, skills and AI agents for businesses. Remote-friendly roles.",
       "keywords": "AI jobs, software developer jobs, remote developer jobs, design jobs, internships Mumbai, AI startup careers",
       "priority": 0.5,
       "changefreq": "monthly"

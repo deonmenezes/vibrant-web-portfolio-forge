@@ -205,13 +205,13 @@ const Contact = () => {
   const faqs = [
     {
       q: "What services does Virelity.com offer?",
-      a: "We offer a comprehensive range of digital services including web development, mobile app development, UI/UX design, branding, and digital strategy consulting.",
+      a: "We set up the harness around AI for businesses: custom MCP servers that connect AI tools to your systems, skills and playbooks, AI agents, coding-agent setup for engineering teams, guardrails and evals, and team training.",
       icon: Zap,
       color: colors.cyan,
     },
     {
       q: "How long does a typical project take?",
-      a: "Project timelines vary depending on complexity and scope. A simple website might take 4-6 weeks, while a complex web application could take 3-6 months. We'll provide a detailed timeline during our initial consultation.",
+      a: "It depends on the job. A first MCP server or skill is a small project, and a rollout across several teams takes longer. We give you a timeline on the first call, once we have seen how your team works.",
       icon: Clock,
       color: colors.electric,
     },
@@ -223,7 +223,7 @@ const Contact = () => {
     },
     {
       q: "Do you offer maintenance and support after launch?",
-      a: "Yes, we offer various support and maintenance packages to ensure your digital product continues to perform optimally after launch. We can discuss these options based on your specific needs.",
+      a: "Yes. Models and tools change often, so we keep tuning the skills, agents and MCP servers we set up, and we train new team members as they join.",
       icon: Users,
       color: colors.coral,
     },
@@ -286,10 +286,10 @@ const Contact = () => {
                 transition={{ duration: 0.8, delay: 0.2 }}
                 className="text-5xl md:text-7xl lg:text-8xl font-black mb-8 uppercase"
               >
-                <span className="text-white">Let's Create</span>
+                <span className="text-white">Let's put</span>
                 <br />
                 <span className="text-vision-gold relative inline-block">
-                  Something Amazing
+                  AI to work
                   <motion.div
                     className="absolute -bottom-2 left-0 h-4 bg-vision-gold/30 w-full"
                     initial={{ scaleX: 0 }}
@@ -319,7 +319,6 @@ const Contact = () => {
                 className="flex flex-wrap justify-center gap-4"
               >
                 {[
-                  { icon: Users, text: "500+ Happy Clients", color: colors.cyan },
                   { icon: Target, text: "24hr Response", color: colors.electric },
                   { icon: Zap, text: "Free Consultation", color: colors.coral },
                 ].map((stat, index) => (
@@ -391,7 +390,7 @@ const Contact = () => {
                 </h2>
               </div>
               <p className="text-xl text-white/60 max-w-2xl mx-auto font-medium">
-                Ready to bring your ideas to life? Send us a message and let's create something amazing together.
+                Tell us how your team works today. We'll reply with the first job worth handing to AI.
               </p>
             </motion.div>
 

@@ -335,7 +335,7 @@ const Gpt55Party = () => {
                 </p>
                 <p className="text-base leading-relaxed mb-4">
                   I build AI agents and ship LLM-backed product work at{" "}
-                  <Link to="/services/ai-solutions" className="underline hover:text-primary">
+                  <Link to="/services" className="underline hover:text-primary">
                     Virelity
                   </Link>
                   . If you&apos;re building on top of GPT-5.5, want help
