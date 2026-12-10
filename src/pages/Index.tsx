@@ -2,11 +2,12 @@ import { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { Footer } from "@/components/Footer";
+import { HarnessExplodedView } from "@/components/HarnessExplodedView";
 import { Navbar } from "@/components/Navbar";
 import { SEOBreadcrumbs } from "@/components/SEOBreadcrumbs";
 import { useAnalyticsEvents } from "@/hooks/use-analytics";
 import { BOOK_CALL_URL } from "@/lib/contact";
-import { glossary, offerings, openSource, steps } from "@/data/offerings";
+import { glossary, openSource, steps } from "@/data/offerings";
 
 const clients = [
   { name: "Callbook.ai", url: "https://www.callbook.ai/" },
@@ -155,19 +156,7 @@ const Index = () => {
                 <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-vision-gold">What we set up</p>
                 <h2 className="text-4xl font-black uppercase leading-none md:text-6xl">The whole harness, one team</h2>
               </div>
-              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {offerings.map(({ id, icon: Icon, title, text }) => (
-                  <Link
-                    key={id}
-                    to={`/services#${id}`}
-                    className="group flex flex-col border-2 border-white/15 bg-black p-8 transition-all hover:-translate-x-1 hover:-translate-y-1 hover:border-white hover:shadow-[6px_6px_0_0_#F59E0B]"
-                  >
-                    <Icon className="mb-6 h-8 w-8 text-vision-gold" aria-hidden="true" />
-                    <h3 className="mb-3 text-2xl font-black uppercase">{title}</h3>
-                    <p className="leading-relaxed text-white/65">{text}</p>
-                  </Link>
-                ))}
-              </div>
+              <HarnessExplodedView />
             </div>
           </section>
 
